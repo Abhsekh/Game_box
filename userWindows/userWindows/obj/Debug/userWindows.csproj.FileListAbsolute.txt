@@ -1,0 +1,9 @@
+C:\Users\hp\source\repos\userWindows\userWindows\bin\Debug\userWindows.exe.config
+C:\Users\hp\source\repos\userWindows\userWindows\bin\Debug\userWindows.exe
+C:\Users\hp\source\repos\userWindows\userWindows\bin\Debug\userWindows.pdb
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.Properties.Resources.resources
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.exe
+C:\Users\hp\source\repos\userWindows\userWindows\obj\Debug\userWindows.pdb
